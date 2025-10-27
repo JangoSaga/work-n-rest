@@ -1,0 +1,46 @@
+{
+    "manifest_version": 3,
+    "name": "Work-n-Rest",
+    "version": "1.0.0",
+    "description": "Chrome extension designed for productive work",
+    "icons": {
+        "48": "icon.png",
+        "128": "icon.png"
+    },
+    "permissions": [
+        "tabs",
+        "scripting",
+        "storage",
+        "webNavigation"
+    ],
+    "action": {
+        "default_popup": "./pages/popup.html",
+        "default_title": "Pomodoro Focus"
+    },
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "content.js"
+            ]
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "pages/warning.html"
+            ],
+            "matches": [
+                "<all_urls>"
+            ]
+        }
+    ]
+}

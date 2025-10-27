@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../styles/warning.css">
+    <title>Site Blocked - Pomodoro Focus</title>
+</head>
+
+<body>
+    <div class="warning-container">
+        <div class="warning-icon">
+            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#ff5252" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="15" y1="9" x2="9" y2="15" />
+                <line x1="9" y1="9" x2="15" y2="15" />
+            </svg>
+        </div>
+        <h1>Distracting Site Blocked</h1>
+        <p class="warning-message">You're in Focus Mode. Stay on track!</p>
+
+        <div class="timer-circle">
+            <svg class="progress-ring" width="120" height="120">
+                <circle class="progress-ring-circle" stroke="#667eea" stroke-width="8" fill="transparent" r="52" cx="60"
+                    cy="60" />
+            </svg>
+            <div class="timer-text">
+                <span id="timer">30</span>
+                <span class="timer-label">seconds</span>
+            </div>
+        </div>
+
+        <p class="auto-close">This page will redirect automatically</p>
+
+        <button id="goBack" class="btn-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6" />
+            </svg>
+            <span>Return to Work</span>
+        </button>
+    </div>
+    <script src="../scripts/warning.js"></script>
+</body>
+
+</html>
